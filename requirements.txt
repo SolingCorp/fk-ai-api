@@ -4,3 +4,5 @@ pydantic
 google-genai
 httpx
 python-dotenv
+python-docx
+python-multipart
